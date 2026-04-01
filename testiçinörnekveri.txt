@@ -1,0 +1,5 @@
+uygulama arayüzünü denemek için örnek kullanıcı verileri
+Kullanıcı Adı: hakan_eren_986
+Şifre: VtXR-2SD*CEU
+SensorID: 565
+(ideal nem 50-70 arası)
